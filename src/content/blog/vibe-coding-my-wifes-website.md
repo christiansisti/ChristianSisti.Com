@@ -4,6 +4,8 @@ description: "I rebuilt ariannalanzillotti.com using AI in 6 days. The technical
 pubDate: 2026-07-30
 tags: ["ai", "vibe-coding", "engineering", "leadership"]
 draft: false
+heroImage: "2026/vibe-coding-my-wifes-website/desktop-and-mobile.png"
+heroImageAlt: "ariannalanzillotti.com on desktop in Italian and on mobile in English, both showing the home page with a portrait of Arianna Lanzillotti"
 ---
 
 Recently I rebuilt my own personal site using Claude Code. It went well enough that I wrote about it. Then I asked myself: "Would it work for a non-technical project, with a real client?"
@@ -49,6 +51,8 @@ It had silently cut an entire paragraph. Not flagged, not summarised, just gone.
 
 I caught it. But only because I read the original source against the output, line by line. If I'd approved it on first glance, which, honestly, I almost did, those facts would have been missing today.
 
+![The biography page on ariannalanzillotti.com, with the restored facts: tenor Josep Viader, the podium at world dance championships, and the musicals Pinocchio, Peter Pan and Grease](../../assets/blog/2026/vibe-coding-my-wifes-website/biography-restored-facts.png)
+
 This is the thing about AI-assisted content work that nobody says clearly enough: **the model summarises by omission, not by error**. It doesn't lie. It just quietly leaves things out. And the things it leaves out are often the specific, textured details that make a person real.
 
 ## The Cloudflare Mistake I Made Myself
@@ -70,6 +74,8 @@ A trilingual website (Italian, Spanish, English), live at [ariannalanzillotti.co
 - A contact page with two separate forms — one for general contact via Web3Forms, one for newsletter signup via Kit — both with AJAX submission, no page reload, and session-persistent "thank you" state
 - Smooth client-side navigation via Astro's ClientRouter
 - Full deployment on Cloudflare Pages with automatic redeploy on every push to `main`
+
+![The music page on ariannalanzillotti.com: a grid of single covers, each with a Listen on Spotify link](../../assets/blog/2026/vibe-coding-my-wifes-website/music-page.png)
 
 ### Estimated Effort
 **Calendar time**: 6 days.  **Working hours:** 15–25.
