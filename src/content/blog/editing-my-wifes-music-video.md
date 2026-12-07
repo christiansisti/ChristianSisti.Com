@@ -12,7 +12,7 @@ A few months ago I wrote about [vibe coding my wife's website](/blog/vibe-coding
 
 So I asked myself the same question as last time, one level harder. AI helped me build a website for a non-technical client. Could it help an engineer who had never edited a video make an official music video that a pop artist is happy to put her name on?
 
-Here is how it went, from a folder of raw 4K files to a YouTube Premiere on **Friday 4 December at 19:00**.
+Here is how it went, from a folder of raw 4K files to an official music video, premiered on YouTube on 4 December.
 
 ## The Brief
 
@@ -88,6 +88,6 @@ I did not become a video editor. I became an engineer who can ship a music video
 
 ![Arianna Lanzillotti seen from behind, looking at the sea from a railing, with the title ARIANNA LANZILLOTTI, Così. The opening frame of the music video](../../assets/blog/2026/editing-my-wifes-music-video/cosi-opening-title.jpg)
 
-***The Premiere is on Friday 4 December at 19:00 CET. If you read this far, come and watch it.**
+**The video is out. If you read this far, [come and watch it](https://youtu.be/-lL6k2M_rhE).**
 
 Arianna's music, and the video, are on [ariannalanzillotti.com](https://ariannalanzillotti.com).
